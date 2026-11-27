@@ -1,0 +1,59 @@
+{
+  "dataset": "LabGuardian common normalized curves v1",
+  "scenario_count": 1000,
+  "seconds_per_scenario": 86400,
+  "sampling_interval_seconds": 1,
+  "baseline_adc_reference": 195,
+  "normal_reference_band_adc": [
+    192,
+    198
+  ],
+  "curve_norm_definition": "0=baseline ADC 195; 1=one TWA-reference ADC excursion for the selected sensor",
+  "sensor_twa_adc_reference": {
+    "mq3": 995,
+    "mq9": 719,
+    "mq135": 323
+  },
+  "class_counts": {
+    "normal": 200,
+    "long_exposure": 200,
+    "night_exposure": 200,
+    "repeated_exposure": 200,
+    "high_alert_pattern": 200
+  },
+  "split_counts": {
+    "train": 800,
+    "test": 100,
+    "validation": 100
+  },
+  "per_class_split": {
+    "normal": {
+      "train": 160,
+      "test": 20,
+      "validation": 20
+    },
+    "long_exposure": {
+      "train": 160,
+      "validation": 20,
+      "test": 20
+    },
+    "night_exposure": {
+      "train": 160,
+      "validation": 20,
+      "test": 20
+    },
+    "repeated_exposure": {
+      "train": 160,
+      "test": 20,
+      "validation": 20
+    },
+    "high_alert_pattern": {
+      "train": 160,
+      "test": 20,
+      "validation": 20
+    }
+  },
+  "seed": 20261125,
+  "storage_dtype": "float16; cast to float32 when loading for model training",
+  "warning": "Synthetic pattern data only; not calibrated gas concentration, TWA, STEL, or IDLH measurements."
+}

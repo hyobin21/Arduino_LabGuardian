@@ -1,0 +1,30 @@
+{
+  "description": "User-provided reference table. Values are editable configuration inputs, not verified calibration results.",
+  "sensors": {
+    "mq3": {
+      "analyte": "ethanol",
+      "twa_8h": {"ppm": 1000, "adc": 995},
+      "stel_15min": null,
+      "idlh": {"ppm": 3300, "adc": 1010}
+    },
+    "mq9": {
+      "analyte": "LPG",
+      "twa_8h": {"ppm": 1000, "adc": 719},
+      "stel_15min": null,
+      "idlh": {"ppm": 2000, "adc": 783},
+      "note": "The source table also contains the wording 'LEL의 10%'; its exact interpretation has not been independently verified."
+    },
+    "mq135": {
+      "analyte": "NH3",
+      "twa_8h": {"ppm": 25, "adc": 323},
+      "stel_15min": {"ppm": 35, "adc": 355},
+      "idlh": {"ppm": 300, "adc": 578}
+    }
+  },
+  "calculation_notes": {
+    "twa": "8-hour time-weighted average; compute over the intended exposure window, not from one instantaneous sample.",
+    "stel": "15-minute short-term exposure average; apply only where a configured STEL exists.",
+    "idlh": "Emergency reference level; ADC mapping requires sensor calibration.",
+    "warning": "Do not interpret these ADC values as validated ppm conversions without calibration under controlled gas concentrations."
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "selected_model_by_validation_balanced_accuracy": "RandomForest",
+  "validation_results": {
+    "RandomForest": {
+      "validation_accuracy": 0.98,
+      "validation_balanced_accuracy": 0.9800000000000001
+    },
+    "ExtraTrees": {
+      "validation_accuracy": 0.98,
+      "validation_balanced_accuracy": 0.9800000000000001
+    },
+    "SVM_RBF": {
+      "validation_accuracy": 0.94,
+      "validation_balanced_accuracy": 0.9400000000000001
+    },
+    "HistGradientBoosting": {
+      "validation_accuracy": 0.97,
+      "validation_balanced_accuracy": 0.97
+    }
+  },
+  "test_accuracy": 0.96,
+  "test_balanced_accuracy": 0.96,
+  "test_classification_report": {
+    "normal": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 20.0
+    },
+    "long_exposure": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 20.0
+    },
+    "night_exposure": {
+      "precision": 0.9473684210526315,
+      "recall": 0.9,
+      "f1-score": 0.9230769230769231,
+      "support": 20.0
+    },
+    "repeated_exposure": {
+      "precision": 0.9047619047619048,
+      "recall": 0.95,
+      "f1-score": 0.926829268292683,
+      "support": 20.0
+    },
+    "high_alert_pattern": {
+      "precision": 0.95,
+      "recall": 0.95,
+      "f1-score": 0.95,
+      "support": 20.0
+    },
+    "accuracy": 0.96,
+    "macro avg": {
+      "precision": 0.9604260651629073,
+      "recall": 0.96,
+      "f1-score": 0.9599812382739212,
+      "support": 100.0
+    },
+    "weighted avg": {
+      "precision": 0.9604260651629073,
+      "recall": 0.96,
+      "f1-score": 0.9599812382739213,
+      "support": 100.0
+    }
+  },
+  "test_confusion_matrix": [
+    [
+      20,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      20,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      18,
+      1,
+      1
+    ],
+    [
+      0,
+      0,
+      1,
+      19,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      1,
+      19
+    ]
+  ],
+  "warning": "Metrics measure performance on synthetic data only; they do not establish real-world gas detection performance."
+}
