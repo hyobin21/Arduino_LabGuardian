@@ -1,0 +1,8 @@
+Validated training environment:
+Python 3.13.5
+NumPy 2.3.5
+Pandas 2.2.3
+scikit-learn 1.8.0
+joblib 1.5.3
+
+The joblib model is version-sensitive. Use these package versions to load the included model, or run scripts/train_models.py in the same Python environment as the LabGuardian app to retrain and save a model compatible with that environment.

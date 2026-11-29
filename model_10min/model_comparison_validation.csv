@@ -1,0 +1,3 @@
+﻿model,validation_accuracy,validation_balanced_accuracy,validation_macro_f1,validation_normal_false_alarm_rate,validation_high_alert_recall,fit_seconds
+HistGradientBoosting,0.9692,0.9692000000000001,0.9691155483394697,0.002,0.978,6.74
+ExtraTrees,0.9508,0.9508000000000001,0.9504008894482396,0.0,0.982,2.01

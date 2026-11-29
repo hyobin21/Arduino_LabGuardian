@@ -1,0 +1,142 @@
+{
+  "selected_model": "HistGradientBoosting",
+  "validation_comparison": [
+    {
+      "model": "HistGradientBoosting",
+      "accuracy": 0.9688,
+      "balanced_accuracy": 0.9687999999999999,
+      "macro_f1": 0.9687312657074474,
+      "normal_false_alarm_rate": 0.002,
+      "high_alert_recall": 0.98,
+      "fit_seconds": 5.679785251617432
+    },
+    {
+      "model": "RandomForest",
+      "accuracy": 0.958,
+      "balanced_accuracy": 0.958,
+      "macro_f1": 0.9578205836854453,
+      "normal_false_alarm_rate": 0.002,
+      "high_alert_recall": 0.98,
+      "fit_seconds": 6.686127662658691
+    },
+    {
+      "model": "SVM_RBF",
+      "accuracy": 0.9576,
+      "balanced_accuracy": 0.9576,
+      "macro_f1": 0.9574483646521601,
+      "normal_false_alarm_rate": 0.002,
+      "high_alert_recall": 0.96,
+      "fit_seconds": 26.3926944732666
+    },
+    {
+      "model": "ExtraTrees",
+      "accuracy": 0.9544,
+      "balanced_accuracy": 0.9544,
+      "macro_f1": 0.9541144671160777,
+      "normal_false_alarm_rate": 0.002,
+      "high_alert_recall": 0.984,
+      "fit_seconds": 3.498739242553711
+    }
+  ],
+  "sample_counts": {
+    "train": 20000,
+    "validation": 2500,
+    "test": 2500
+  },
+  "test_accuracy": 0.9692,
+  "test_balanced_accuracy": 0.9692000000000001,
+  "test_macro_f1": 0.9692336654988363,
+  "test_normal_false_alarm_rate": 0.002,
+  "test_high_alert_recall": 0.956,
+  "class_report": {
+    "normal": {
+      "precision": 0.998,
+      "recall": 0.998,
+      "f1-score": 0.998,
+      "support": 500.0
+    },
+    "long_exposure": {
+      "precision": 1.0,
+      "recall": 0.996,
+      "f1-score": 0.9979959919839679,
+      "support": 500.0
+    },
+    "night_exposure": {
+      "precision": 0.9303675048355899,
+      "recall": 0.962,
+      "f1-score": 0.9459193706981318,
+      "support": 500.0
+    },
+    "repeated_exposure": {
+      "precision": 0.9511201629327902,
+      "recall": 0.934,
+      "f1-score": 0.9424823410696267,
+      "support": 500.0
+    },
+    "high_alert_pattern": {
+      "precision": 0.9676113360323887,
+      "recall": 0.956,
+      "f1-score": 0.9617706237424547,
+      "support": 500.0
+    },
+    "accuracy": 0.9692,
+    "macro avg": {
+      "precision": 0.9694198007601538,
+      "recall": 0.9692000000000001,
+      "f1-score": 0.9692336654988363,
+      "support": 2500.0
+    },
+    "weighted avg": {
+      "precision": 0.9694198007601537,
+      "recall": 0.9692,
+      "f1-score": 0.9692336654988363,
+      "support": 2500.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      499,
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      498,
+      2,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      481,
+      15,
+      4
+    ],
+    [
+      1,
+      0,
+      20,
+      467,
+      12
+    ],
+    [
+      0,
+      0,
+      13,
+      9,
+      478
+    ]
+  ],
+  "classes": [
+    "normal",
+    "long_exposure",
+    "night_exposure",
+    "repeated_exposure",
+    "high_alert_pattern"
+  ],
+  "feature_count": 183,
+  "warning": "Synthetic benchmark only. Not real-world gas detection accuracy or certified safety performance."
+}

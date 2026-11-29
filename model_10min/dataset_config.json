@@ -1,0 +1,77 @@
+{
+  "dataset": "LabGuardian independent 10-minute window dataset v3",
+  "source_reference": "24-hour v1 generator: baseline/noise and asymmetric event geometry retained; event duration and timing ranges redesigned for a 600-second observation window.",
+  "window_seconds": 600,
+  "sampling_interval_seconds": 1,
+  "scenario_count": 25000,
+  "scenarios_per_class": 5000,
+  "batch_size": 250,
+  "total_time_series_points": 15000000,
+  "class_counts": {
+    "normal": 5000,
+    "long_exposure": 5000,
+    "night_exposure": 5000,
+    "repeated_exposure": 5000,
+    "high_alert_pattern": 5000
+  },
+  "split_counts": {
+    "train": 20000,
+    "test": 2500,
+    "validation": 2500
+  },
+  "per_class_split": {
+    "normal": {
+      "train": 4000,
+      "validation": 500,
+      "test": 500
+    },
+    "long_exposure": {
+      "train": 4000,
+      "validation": 500,
+      "test": 500
+    },
+    "night_exposure": {
+      "train": 4000,
+      "test": 500,
+      "validation": 500
+    },
+    "repeated_exposure": {
+      "train": 4000,
+      "validation": 500,
+      "test": 500
+    },
+    "high_alert_pattern": {
+      "train": 4000,
+      "validation": 500,
+      "test": 500
+    }
+  },
+  "sensors": [
+    "mq3",
+    "mq9",
+    "mq135"
+  ],
+  "baseline_adc_range": [
+    145.01,
+    304.99
+  ],
+  "normalized_curve": "curve_norm=0 is nominal baseline; curve_norm=1 is one configured sensor TWA-reference ADC excursion. This is a simulation scale, not ppm.",
+  "night_interval": "22:00-06:00",
+  "class_semantics": {
+    "normal": "baseline drift/noise, benign small excursions, occasional moderate transient",
+    "long_exposure": "one broad sustained rise/plateau/recovery within the 10-minute window",
+    "night_exposure": "one or two short-to-medium exposure events with a nighttime window clock; broad long morphology is assigned to long_exposure",
+    "repeated_exposure": "two to five irregularly spaced exposure-like rises with varied amplitudes and incomplete recoveries",
+    "high_alert_pattern": "one or two rapid, prominent high-amplitude events; not an IDLH determination"
+  },
+  "window_label_rule": "Exactly one dominant scenario label per 10-minute window. Per-second event annotations are stored separately in timestep_labels.",
+  "cross_window_rule": "No joining or merging of consecutive windows in this dataset or classifier. The app handles consecutive predictions.",
+  "split_rule": "Independent synthetic windows are stratified by class into train/validation/test; generated with one fixed seed.",
+  "warning": "Synthetic normalized curves and illustrative ADC mapping only. Not calibrated ppm, real sensor accuracy, TWA/STEL/IDLH compliance, or a certified safety alarm.",
+  "seed": 20261129,
+  "storage_dtype": {
+    "curve_norm": "float16",
+    "adc_values": "uint16",
+    "timestep_labels": "uint8"
+  }
+}

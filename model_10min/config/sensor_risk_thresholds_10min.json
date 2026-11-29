@@ -1,0 +1,40 @@
+{
+  "version": "1.0",
+  "window_seconds": 600,
+  "sampling_interval_seconds": 1,
+  "twa_fraction": 0.65,
+
+  "baseline_adc_provisional": {
+    "mq3": 235,
+    "mq9": 235,
+    "mq135": 235
+  },
+
+  "sensors": {
+    "mq3": {
+      "twa_adc_reference": 995,
+      "exposure_entry_adc_override": null,
+      "stel_adc_reference": null,
+      "idlh_adc_reference": 1010
+    },
+    "mq9": {
+      "twa_adc_reference": 719,
+      "exposure_entry_adc_override": null,
+      "stel_adc_reference": null,
+      "idlh_adc_reference": 783
+    },
+    "mq135": {
+      "twa_adc_reference": 323,
+      "exposure_entry_adc_override": 400,
+      "stel_adc_reference": 355,
+      "idlh_adc_reference": 578
+    }
+  },
+
+  "night_window": {
+    "start_hour": 22,
+    "end_hour": 6
+  },
+
+  "warning": "Prototype ADC thresholds only. Not calibrated ppm or certified safety limits."
+}
