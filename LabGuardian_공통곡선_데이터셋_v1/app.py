@@ -27,7 +27,7 @@ LOG_COLUMNS = ["received_at", "arduino_ms", *SENSOR_COLUMNS]
 SENSOR_LABELS = {"mq3": "MQ-3", "mq9": "MQ-9", "mq135": "MQ-135"}
 
 st.set_page_config(
-    page_title="LabGuardian | Laboratory Monitoring",
+    page_title="Arduino_LabGuardian | 아두이노 가스센서를 사용한 실험실 모니터링 AI",
     page_icon="🧪",
     layout="wide",
     initial_sidebar_state="expanded",
@@ -572,7 +572,7 @@ def make_report_markdown(title: str, period_label: str, data: pd.DataFrame, ai_d
 # 상단 헤더 및 사이드바
 # ============================================================
 st.markdown('<div class="lg-eyebrow">LABORATORY MONITORING SYSTEM</div>', unsafe_allow_html=True)
-st.title("LabGuardian")
+st.title("Arduino_LabGuardian")
 st.caption("Arduino Mega 2560 · MQ-3 / MQ-9 / MQ-135 · 1 Hz data acquisition")
 
 with st.sidebar:
